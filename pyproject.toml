@@ -45,7 +45,7 @@ translations = []
 docker     = []
 
 [tool.splent.contract.requires]
-features = ["auth", "planner_calendars"]
+features = ["auth", "calendars"]
 env_vars = []
 signals  = ["user-registered"]
 

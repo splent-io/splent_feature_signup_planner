@@ -2,7 +2,7 @@
 perfil y el calendario «Personal»."""
 
 from splent_io.splent_feature_auth.models import User
-from splent_io.splent_feature_planner_calendars.models import Calendario
+from splent_io.splent_feature_calendars.models import Calendario
 
 
 def datos(email="eva@example.com"):

@@ -1,6 +1,6 @@
 """Traducciones que registra el refinamiento del registro."""
 
-from splent_io.splent_feature_planner_calendars.utils import registrar_traduccion, traducir_aviso
+from splent_io.splent_feature_calendars.utils import registrar_traduccion, traducir_aviso
 
 
 def test_traduce_el_correo_repetido():

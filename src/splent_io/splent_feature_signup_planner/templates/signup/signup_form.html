@@ -1,5 +1,5 @@
-{% extends "planner_base.html" %}
-{% block title %}Registro · plannER{% endblock %}
+{% extends "calendars_base.html" %}
+{% block title %}Registro{% endblock %}
 {% macro errores(campo) %}{% if campo.errors %}<ul class="errores">{% for e in campo.errors %}<li>{{ e }}</li>{% endfor %}</ul>{% endif %}{% endmacro %}
 {% block content %}
 {% set siguiente = request.args.get('next') %}
