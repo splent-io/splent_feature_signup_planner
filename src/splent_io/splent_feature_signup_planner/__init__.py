@@ -3,7 +3,7 @@
 
 from flask import redirect, request
 from splent_framework.blueprints.base_blueprint import create_blueprint
-from splent_io.splent_feature_auth.routes import safe_next_url
+from splent_framework.urls import safe_next_url
 from splent_io.splent_feature_calendars.utils import registrar_traduccion
 
 signup_planner_bp = create_blueprint(__name__)
